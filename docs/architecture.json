@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    "Local network"
+  ],
+  "repository": "NEXUSWAVE-NETWORK",
+  "modules": [
+    "Endpoint policy",
+    "Discovery records",
+    "Command line"
+  ],
+  "outputs": [
+    "Server and nodes"
+  ]
+}

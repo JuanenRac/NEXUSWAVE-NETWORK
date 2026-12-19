@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "ecosystem": "NEXUSWAVE",
+  "name": "NEXUSWAVE-NETWORK",
+  "version": "0.0.1",
+  "role": "Transport, discovery and secure communication",
+  "stack": "Python 3",
+  "technologies": [
+    "Python",
+    "MQTT",
+    "TLS"
+  ],
+  "deployment_target": "Host computer with Python 3.11+",
+  "maturity": "scaffolding",
+  "family": "Core Services",
+  "parent": null,
+  "native_version": "0.0.1",
+  "build": "python -m unittest discover -s tests",
+  "notes": "Repository skeleton. Nothing has been tried on real hardware."
+}
