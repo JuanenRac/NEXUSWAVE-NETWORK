@@ -39,6 +39,14 @@ NEXUSWAVE ist eine modulare Plattform aus Knoten, Teilsystemen und Werkzeugen, u
 
 Der Netzwerkagent des Ökosystems: wie Komponenten einander finden und sicher kommunizieren. Audiotransport zwischen Knoten und Synchronisation sind noch offen. Heute gibt es, nur mit Tests am PC erprobt: die Regel, die eine Server- oder Broker-Adresse annimmt oder ablehnt, mit ihrer Kommandozeile, und ein Modell von Erkennung und Verbindungszustand, das nichts sendet und keine Verbindung öffnet.
 
+## Bildschirmfotos
+
+<p align="center">
+  <img src="docs/screenshots/network-policy.png" alt="Echte Ausgabe der Adressprüfung mit Beispieladressen; es wird keine Verbindung geöffnet." width="100%">
+</p>
+
+<p align="center"><em>Echte Ausgabe der Adressprüfung mit Beispieladressen; es wird keine Verbindung geöffnet.</em></p>
+
 ## Projektstatus
 
 🟢 Fertig und geprüft · 🟡 Funktioniert mit bekannten Grenzen · 🟠 Teilweise oder ungeprüft · 🔴 Nicht vorhanden

@@ -39,6 +39,14 @@ O NEXUSWAVE é uma plataforma modular de nós, subsistemas e ferramentas para ge
 
 O agente de rede do ecossistema: como os componentes se encontram e comunicam em segurança. O transporte de áudio entre nós e a sincronização ainda não estão decididos. Hoje tem, experimentado apenas com testes no PC: a regra que aceita ou recusa o endereço de um servidor ou broker, com a sua linha de comandos, e um modelo de descoberta e estado da ligação que não envia nada nem abre qualquer ligação.
 
+## Capturas de ecrã
+
+<p align="center">
+  <img src="docs/screenshots/network-policy.png" alt="Saída real da verificação de endereços com endereços de exemplo; não abre qualquer ligação." width="100%">
+</p>
+
+<p align="center"><em>Saída real da verificação de endereços com endereços de exemplo; não abre qualquer ligação.</em></p>
+
 ## Estado do projeto
 
 🟢 Feito e verificado · 🟡 Funciona, com limites conhecidos · 🟠 Feito em parte ou por verificar · 🔴 Por fazer

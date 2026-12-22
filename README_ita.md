@@ -39,6 +39,14 @@ NEXUSWAVE è una piattaforma modulare di nodi, sottosistemi e strumenti per gene
 
 L'agente di rete dell'ecosistema: come i componenti si trovano e comunicano in sicurezza. Il trasporto audio tra nodi e la sincronizzazione non sono ancora decisi. Oggi ci sono, provati solo con test su PC: la regola che accetta o rifiuta l'indirizzo di un server o broker, con la sua riga di comando, e un modello di rilevamento e stato del collegamento che non invia nulla e non apre connessioni.
 
+## Schermate
+
+<p align="center">
+  <img src="docs/screenshots/network-policy.png" alt="Output reale del controllo degli indirizzi con indirizzi di esempio; non apre alcuna connessione." width="100%">
+</p>
+
+<p align="center"><em>Output reale del controllo degli indirizzi con indirizzi di esempio; non apre alcuna connessione.</em></p>
+
 ## Stato del progetto
 
 🟢 Fatto e verificato · 🟡 Funziona con limiti noti · 🟠 Parziale o non verificato · 🔴 Non fatto
