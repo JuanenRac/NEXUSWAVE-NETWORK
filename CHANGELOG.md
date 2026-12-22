@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Tests of limits and failures of the endpoint policy: edges of the private ranges, names that only look local, case, ports out of range, malformed and empty addresses, credentials on every scheme, the two refusal reasons and the exit codes of the command line. Deterministic, without network.
+
 - The project manifest states its level of evidence (`evidence`: `none`, nothing has been shown to work on a bench or in use) and whether the repository depends on hardware (`hardware_bound`: `false`).
 
 ### Changed
