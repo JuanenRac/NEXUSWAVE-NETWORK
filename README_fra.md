@@ -39,6 +39,14 @@ NEXUSWAVE est une plateforme modulaire de nœuds, de sous-systèmes et d'outils 
 
 L'agent réseau de l'écosystème : comment les composants se trouvent et communiquent en sécurité. Le transport audio entre nœuds et la synchronisation ne sont pas encore décidés. Aujourd'hui il y a, essayé uniquement avec des tests sur PC : la règle qui accepte ou refuse l'adresse d'un serveur ou d'un broker, avec sa ligne de commande, et un modèle de découverte et d'état de liaison qui n'envoie rien et n'ouvre aucune connexion.
 
+## Captures d'écran
+
+<p align="center">
+  <img src="docs/screenshots/network-policy.png" alt="Sortie réelle de la vérification d'adresses avec des adresses d'exemple ; aucune connexion n'est ouverte." width="100%">
+</p>
+
+<p align="center"><em>Sortie réelle de la vérification d'adresses avec des adresses d'exemple ; aucune connexion n'est ouverte.</em></p>
+
 ## État du projet
 
 🟢 Fait et vérifié · 🟡 Fonctionne avec des limites connues · 🟠 Partiel ou non vérifié · 🔴 Pas fait

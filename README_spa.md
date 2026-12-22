@@ -39,6 +39,14 @@ NEXUSWAVE es una plataforma modular de nodos, subsistemas y herramientas para ge
 
 El agente de red del ecosistema: cómo se encuentran los componentes y hablan de forma segura. El transporte de audio entre nodos y la sincronización aún no están decididos. Hoy tiene, probado solo con pruebas en el PC: la regla que acepta o rechaza la dirección de un servidor o broker, con su línea de comandos, y un modelo de descubrimiento y estado del enlace que no envía nada ni abre ninguna conexión.
 
+## Capturas de pantalla
+
+<p align="center">
+  <img src="docs/screenshots/network-policy.png" alt="Salida real de la comprobación de direcciones con direcciones de ejemplo; no abre ninguna conexión." width="100%">
+</p>
+
+<p align="center"><em>Salida real de la comprobación de direcciones con direcciones de ejemplo; no abre ninguna conexión.</em></p>
+
 ## Estado del proyecto
 
 🟢 Hecho y verificado · 🟡 Funciona, con límites conocidos · 🟠 Hecho en parte o sin verificar · 🔴 Sin hacer

@@ -39,6 +39,14 @@ NEXUSWAVE is a modular platform of nodes, subsystems and tools to generate, proc
 
 The network agent of the ecosystem: how components find each other and talk safely. The transport of audio between nodes and the synchronisation are not decided yet. Today it has, tried only with host tests: the rule that accepts or refuses a server or broker address, with its command line, and a model of discovery and link state that sends nothing and opens no connection.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/network-policy.png" alt="Real output of the address check with example addresses; it opens no connection." width="100%">
+</p>
+
+<p align="center"><em>Real output of the address check with example addresses; it opens no connection.</em></p>
+
 ## Project status
 
 🟢 Done and verified · 🟡 Works, with known limits · 🟠 Partly done or not verified yet · 🔴 Not done
