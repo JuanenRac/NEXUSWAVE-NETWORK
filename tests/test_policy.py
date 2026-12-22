@@ -16,7 +16,7 @@ from nexuswave_network.policy import parse_endpoint
 
 class PolicyTest(unittest.TestCase):
     def test_accepted(self):
-        for url in ("http://192.168.1.10:18090", "mqtt://localhost:1883", "mqtts://broker.example", "https://8.8.8.8"):
+        for url in ("http://192.168.1.10:18190", "mqtt://localhost:1883", "mqtts://broker.example", "https://8.8.8.8"):
             parse_endpoint(url)
 
     def test_refused(self):

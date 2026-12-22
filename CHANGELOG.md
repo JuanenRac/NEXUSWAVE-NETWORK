@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- The default port of NEXUSWAVE-SERVER is now 18190 (it was 18090, which another program of the same machine uses); the defaults and examples here follow.
 - Screenshots in the eight READMEs, taken from the running software (`docs/screenshots/`); the captions say where the data comes from. The `Screenshots` workflow of NEXUSWAVE-DOCS takes them again.
 
 - README (eight languages) and `docs/DESIGN.md`: state the address rule and the discovery and link-state model that exist, which send nothing.
