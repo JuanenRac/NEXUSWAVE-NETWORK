@@ -31,13 +31,13 @@ GPL-3.0-or-later - see LICENSE
 
 ---
 
-**A che punto è:** la versione 0.0.1 è uno scheletro. Esiste una struttura minima con i suoi test; le funzioni descritte sotto sono previste. Nulla è stato provato su hardware reale.
+**A che punto è:** versione 0.0.1. Oltre allo scheletro ci sono i primi pezzi funzionanti, provati solo con test automatici su PC; le altre funzioni descritte sotto sono previste. Nulla è stato provato su hardware reale.
 
 ## Panoramica
 
 NEXUSWAVE è una piattaforma modulare di nodi, sottosistemi e strumenti per generare, elaborare, distribuire, sorvegliare e controllare la radiodiffusione FM analogica. Lavora con MPX in banda base; non genera né amplifica RF.
 
-L'agente di rete dell'ecosistema: come i componenti si trovano e comunicano in sicurezza. Il trasporto audio tra nodi e la sincronizzazione non sono ancora decisi.
+L'agente di rete dell'ecosistema: come i componenti si trovano e comunicano in sicurezza. Il trasporto audio tra nodi e la sincronizzazione non sono ancora decisi. Oggi ci sono, provati solo con test su PC: la regola che accetta o rifiuta l'indirizzo di un server o broker, con la sua riga di comando, e un modello di rilevamento e stato del collegamento che non invia nulla e non apre connessioni.
 
 ## Stato del progetto
 
@@ -45,8 +45,8 @@ L'agente di rete dell'ecosistema: come i componenti si trovano e comunicano in s
 
 | Area | Stato | Cosa significa |
 |---|---|---|
-| Software | 🟠 | Scheletro minimo; le funzioni previste non sono scritte. |
-| Test | 🟠 | I test coprono solo lo scheletro. |
+| Software | 🟠 | Scritto in parte: esistono i primi pezzi; le altre funzioni previste non sono scritte. |
+| Test | 🟠 | Test automatici su PC con dati inventati; nessun apparecchio reale. |
 | Hardware | 🔴 | Nulla è stato eseguito su hardware reale. |
 | Documentazione | 🟠 | Otto README e prime note; crescerà con il codice. |
 

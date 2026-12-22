@@ -31,13 +31,13 @@ GPL-3.0-or-later - see LICENSE
 
 ---
 
-**Où en est le projet :** la version 0.0.1 est une ébauche. Il existe une structure minimale avec ses tests ; les fonctions décrites ci-dessous sont prévues. Rien n'a été essayé sur du matériel réel.
+**Où en est le projet :** version 0.0.1. Au-delà de l'ébauche, il y a de premières pièces qui fonctionnent, essayées seulement avec des tests automatiques sur PC ; les autres fonctions décrites ci-dessous sont prévues. Rien n'a été essayé sur du matériel réel.
 
 ## Vue d'ensemble
 
 NEXUSWAVE est une plateforme modulaire de nœuds, de sous-systèmes et d'outils pour générer, traiter, distribuer, surveiller et contrôler la radiodiffusion FM analogique. Elle travaille en MPX bande de base ; elle ne génère ni n'amplifie de RF.
 
-L'agent réseau de l'écosystème : comment les composants se trouvent et communiquent en sécurité. Le transport audio entre nœuds et la synchronisation ne sont pas encore décidés.
+L'agent réseau de l'écosystème : comment les composants se trouvent et communiquent en sécurité. Le transport audio entre nœuds et la synchronisation ne sont pas encore décidés. Aujourd'hui il y a, essayé uniquement avec des tests sur PC : la règle qui accepte ou refuse l'adresse d'un serveur ou d'un broker, avec sa ligne de commande, et un modèle de découverte et d'état de liaison qui n'envoie rien et n'ouvre aucune connexion.
 
 ## État du projet
 
@@ -45,8 +45,8 @@ L'agent réseau de l'écosystème : comment les composants se trouvent et commun
 
 | Domaine | État | Signification |
 |---|---|---|
-| Logiciel | 🟠 | Ébauche minimale ; les fonctions prévues ne sont pas écrites. |
-| Tests | 🟠 | Les tests ne couvrent que l'ébauche. |
+| Logiciel | 🟠 | Écrit en partie : les premières pièces existent ; les autres fonctions prévues ne sont pas écrites. |
+| Tests | 🟠 | Tests automatiques sur PC avec des données inventées ; aucun matériel réel. |
 | Matériel | 🔴 | Rien n'a tourné sur du matériel réel. |
 | Documentation | 🟠 | Huit README et premières notes ; elle grandira avec le code. |
 

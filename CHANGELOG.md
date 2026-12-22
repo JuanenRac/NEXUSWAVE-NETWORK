@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- README (eight languages) and `docs/DESIGN.md`: state the address rule and the discovery and link-state model that exist, which send nothing.
 - Tests of limits and failures of the endpoint policy: edges of the private ranges, names that only look local, case, ports out of range, malformed and empty addresses, credentials on every scheme, the two refusal reasons and the exit codes of the command line. Deterministic, without network.
 - Discovery and link-state model (`link.py`): announcements and the clock are passed in, so it is deterministic; nodes are reported as unknown, up, degraded or lost, and forgotten after a silence. It sends nothing and opens no connection. Its thresholds are read from a configuration file (`docs/link.config.example.json`) that refuses unknown settings and inconsistent values, with host tests.
 
