@@ -12,6 +12,11 @@ from urllib.parse import urlsplit
 ENCRYPTED = {"https", "wss", "mqtts"}
 PLAIN = {"http", "ws", "mqtt"}
 
+# Where unauthenticated audio may go or come from: loopback, private and link-local IPv4.
+MEDIA_NETWORKS = tuple(
+    ipaddress.ip_network(text) for text in ("127.0.0.0/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "169.254.0.0/16")
+)
+
 
 @dataclass(frozen=True)
 class Endpoint:
@@ -27,8 +32,24 @@ def _is_local(host: str) -> bool:
         address = ipaddress.ip_address(host)
     except ValueError:
         return False
-    # 0.0.0.0 and :: are not a destination, although the address library counts them as private.
-    return not address.is_unspecified and (address.is_private or address.is_loopback)
+    # 0.0.0.0, ::, broadcast, multicast and the reserved ranges are not one machine of this network, although the address
+    # library counts some of them as private.
+    if address.is_unspecified or address.is_multicast or (address.version == 4 and address.is_reserved):
+        return False
+    return address.is_private or address.is_loopback
+
+
+def check_media_address(host: str) -> str:
+    """Returns the address when audio may be sent to it: an IPv4 number that is loopback, private or link-local."""
+    if not isinstance(host, str):
+        raise ValueError("an address must be text")
+    try:
+        address = ipaddress.IPv4Address(host)
+    except ValueError:
+        raise ValueError(f"not an IPv4 address: {host!r}") from None
+    if not any(address in network for network in MEDIA_NETWORKS):
+        raise ValueError(f"audio is only sent to loopback, private and link-local addresses: {host}")
+    return host
 
 
 def parse_endpoint(url: str) -> Endpoint:

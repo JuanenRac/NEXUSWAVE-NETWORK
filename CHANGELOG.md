@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Model of the sender of the audio that goes to a node (`media.py`): one or two paths with the same stream, and parity packets over rows and columns in the format of NEXUSWAVE-NODE-IP-MPX. Its configuration refuses unknown or inconsistent settings and addresses that are not loopback, private or link-local. It opens and sends nothing. Host tests only.
+- Fixed: the endpoint policy took broadcast (`255.255.255.255`) and reserved IPv4 addresses as private, so an unencrypted protocol was accepted on them.
 - Fixed: the link configuration accepted `NaN` (no link was ever declared lost), infinity, booleans, text and fractional counts, and a file holding something other than a JSON object; all are refused with a `ValueError`.
 - Fixed: the unspecified addresses `0.0.0.0` and `::` were accepted for unencrypted protocols.
 - Documentation of installation, configuration, programming interface, security and tests (`docs/`), with a test that keeps it in step with the code.
