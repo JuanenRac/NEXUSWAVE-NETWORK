@@ -63,6 +63,9 @@ class LoopbackTest(unittest.TestCase):
     def test_only_loopback(self):
         with self.assertRaises(ValueError):
             discovery.Listener(LinkMonitor(), host="0.0.0.0")
+        for host in ("", "192.0.2.1", "localhost", "127.0.0.1 "):
+            with self.subTest(host=host), self.assertRaises(ValueError):
+                discovery.Listener(LinkMonitor(), host=host)
         with self.assertRaises(ValueError):
             discovery.announce("a", ("192.0.2.1", 9), 1)
 
