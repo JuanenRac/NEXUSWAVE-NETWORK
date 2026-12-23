@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Fixed: the link configuration accepted `NaN` (no link was ever declared lost), infinity, booleans, text and fractional counts, and a file holding something other than a JSON object; all are refused with a `ValueError`.
+- Fixed: the unspecified addresses `0.0.0.0` and `::` were accepted for unencrypted protocols.
+- Documentation of installation, configuration, programming interface, security and tests (`docs/`), with a test that keeps it in step with the code.
 - The simulated discovery binds and sends to the loopback address it has checked, not to the text it was given; more addresses refused in the tests (code scanning alert).
 - Discovery simulated on the loopback (`discovery.py`): announcements as `state.heartbeat` messages over UDP, strict reading of what arrives, and a listener that records them in the link model. It refuses any address that is not loopback and sends nothing unless called; it is not authenticated. Host tests only.
 - The default port of NEXUSWAVE-SERVER is now 18190 (it was 18090, which another program of the same machine uses); the defaults and examples here follow.

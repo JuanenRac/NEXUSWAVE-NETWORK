@@ -27,7 +27,8 @@ def _is_local(host: str) -> bool:
         address = ipaddress.ip_address(host)
     except ValueError:
         return False
-    return address.is_private or address.is_loopback
+    # 0.0.0.0 and :: are not a destination, although the address library counts them as private.
+    return not address.is_unspecified and (address.is_private or address.is_loopback)
 
 
 def parse_endpoint(url: str) -> Endpoint:
