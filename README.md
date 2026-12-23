@@ -37,7 +37,7 @@ GPL-3.0-or-later - see LICENSE
 
 NEXUSWAVE is a modular platform of nodes, subsystems and tools to generate, process, distribute, monitor and control analog FM broadcast. It works with MPX baseband; it does not generate or amplify RF.
 
-The network agent of the ecosystem: how components find each other and talk safely. The transport of audio between nodes and the synchronisation are not decided yet. Today it has, tried only with host tests: the rule that accepts or refuses a server or broker address, with its command line, and a model of discovery and link state that sends nothing and opens no connection.
+The network agent of the ecosystem: how components find each other and talk safely. The transport of audio between nodes and the synchronisation are not decided yet. Today it has, tried only with host tests: the rule that accepts or refuses a server or broker address, with its command line, and a model of discovery and link state that sends nothing and opens no connection. It also gives the link state of one leg of a main and backup chain, tried with injected faults on a simulated channel.
 
 ## Screenshots
 

@@ -37,7 +37,7 @@ GPL-3.0-or-later - see LICENSE
 
 NEXUSWAVE ist eine modulare Plattform aus Knoten, Teilsystemen und Werkzeugen, um analogen UKW-Rundfunk zu erzeugen, zu verarbeiten, zu verteilen, zu überwachen und zu steuern. Sie arbeitet mit MPX im Basisband; sie erzeugt und verstärkt kein HF-Signal.
 
-Der Netzwerkagent des Ökosystems: wie Komponenten einander finden und sicher kommunizieren. Audiotransport zwischen Knoten und Synchronisation sind noch offen. Heute gibt es, nur mit Tests am PC erprobt: die Regel, die eine Server- oder Broker-Adresse annimmt oder ablehnt, mit ihrer Kommandozeile, und ein Modell von Erkennung und Verbindungszustand, das nichts sendet und keine Verbindung öffnet.
+Der Netzwerkagent des Ökosystems: wie Komponenten einander finden und sicher kommunizieren. Audiotransport zwischen Knoten und Synchronisation sind noch offen. Heute gibt es, nur mit Tests am PC erprobt: die Regel, die eine Server- oder Broker-Adresse annimmt oder ablehnt, mit ihrer Kommandozeile, und ein Modell von Erkennung und Verbindungszustand, das nichts sendet und keine Verbindung öffnet. Außerdem liefert es den Verbindungszustand eines Zweigs einer Haupt- und Reservekette, mit eingespeisten Fehlern auf einem simulierten Kanal erprobt.
 
 ## Bildschirmfotos
 
