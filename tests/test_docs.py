@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from nexuswave_network.link import LinkConfig
+from nexuswave_network.media import MediaConfig
 
 DOCS = ROOT / "docs"
 
@@ -23,6 +24,13 @@ class DocumentationTest(unittest.TestCase):
         for field in dataclasses.fields(LinkConfig):
             with self.subTest(field.name):
                 self.assertIn(f"| `{field.name}` | {field.default} |", text)
+
+    def test_every_media_setting_is_documented_with_its_default(self):
+        text = (DOCS / "CONFIGURATION.md").read_text(encoding="utf-8")
+        for field in dataclasses.fields(MediaConfig):
+            default = "required" if field.default is dataclasses.MISSING else field.default
+            with self.subTest(field.name):
+                self.assertIn(f"| `{field.name}` | {default} |", text)
 
     def test_the_example_file_holds_the_defaults(self):
         example = json.loads((DOCS / "link.config.example.json").read_text(encoding="utf-8"))

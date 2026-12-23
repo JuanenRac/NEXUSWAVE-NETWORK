@@ -6,6 +6,16 @@ The package offers no HTTP interface. Time is given by the caller, in seconds.
 
 * `parse_endpoint(url)` returns `Endpoint(scheme, host, port)` or raises `ValueError`. Accepted schemes: `https`, `wss`, `mqtts`; and `http`, `ws`, `mqtt` only for `localhost`, loopback and private addresses. Credentials in the address are refused. A host name other than `localhost` is never treated as private.
 
+* `check_media_address(host)` returns the address or raises `ValueError`: only loopback, private and link-local IPv4 numbers, never a name, `0.0.0.0`, broadcast or multicast.
+
+## `nexuswave_network.media`
+
+The sender side of the audio that goes to NEXUSWAVE-NODE-IP-MPX. It builds datagrams and opens nothing.
+
+* `MediaConfig`, `MediaPath`, `load_media_config(path)`: see [CONFIGURATION.md](CONFIGURATION.md).
+* `MediaSender(config, ssrc, first_sequence=0).packet(payload, timestamp)` returns `(path index, datagram)` pairs: the RTP packet on every path, then the parity packets that are now complete.
+* `ParityGroup` and `rtp_header`: the parity format, described in `docs/ROBUSTNESS.md` of NEXUSWAVE-NODE-IP-MPX. It is not RFC 5109 nor SMPTE 2022-1.
+
 ## `nexuswave_network.link`
 
 * `LinkConfig`, `load_config(path)`: see [CONFIGURATION.md](CONFIGURATION.md).

@@ -1,0 +1,11 @@
+{
+  "paths": [
+    { "host": "192.168.1.50", "port": 5004 },
+    { "host": "10.0.0.50", "port": 5006 }
+  ],
+  "payload_type": 96,
+  "fec_payload_type": 97,
+  "row_length": 5,
+  "columns": 0,
+  "column_depth": 0
+}
