@@ -18,6 +18,9 @@ UP = "up"
 DEGRADED = "degraded"
 LOST = "lost"
 
+# Worst first: a chain is only as good as its worst link, and a node with no evidence is worse than a slow one.
+_SEVERITY = (LOST, UNKNOWN, DEGRADED, UP)
+
 _FIELDS = ("hello_interval_s", "lost_after_missed", "degraded_rtt_ms", "degraded_missed", "forget_after_s")
 
 
@@ -95,6 +98,12 @@ class LinkMonitor:
         if missed >= self.config.degraded_missed or slow:
             return DEGRADED
         return UP
+
+    def chain_state(self, node_ids: list[str], now: float) -> str:
+        """The worst link state of the nodes of one leg of a chain, as the `link` of a leg observation."""
+        if not node_ids:
+            raise ValueError("a leg has at least one node")
+        return min((self.state(node_id, now) for node_id in node_ids), key=_SEVERITY.index)
 
     def expire(self, now: float) -> list[str]:
         """Forgets nodes silent for longer than forget_after_s; returns their ids sorted."""
