@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- README (eight languages): the quick facts give the number of automated tests. The list of repositories includes NEXUSWAVE-IOS.
+
 ## [0.0.1] - Endpoint policy, discovery and link monitoring
 
 - README in eight languages brought up to date with what is on `main`, generated from NEXUSWAVE-DOCS.
