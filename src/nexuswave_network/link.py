@@ -9,6 +9,7 @@ Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-
 from __future__ import annotations
 
 import json
+import math
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -29,6 +30,14 @@ class LinkConfig:
     forget_after_s: float = 300.0
 
     def __post_init__(self) -> None:
+        # A NaN fails every comparison, so it would pass the checks below and no link would ever be declared lost.
+        for name in _FIELDS:
+            value = getattr(self, name)
+            if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
+                raise ValueError(f"{name} must be a finite number: {value!r}")
+        for name in ("lost_after_missed", "degraded_missed"):
+            if not isinstance(getattr(self, name), int):
+                raise ValueError(f"{name} must be a whole number")
         if self.hello_interval_s <= 0 or self.forget_after_s <= 0 or self.degraded_rtt_ms <= 0:
             raise ValueError("intervals and thresholds must be positive")
         if self.degraded_missed < 1 or self.lost_after_missed <= self.degraded_missed:
@@ -40,6 +49,8 @@ class LinkConfig:
 def load_config(path: str | Path) -> LinkConfig:
     """Reads the link settings; unknown keys are refused so a typo is not silent."""
     data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError("the configuration must be a JSON object")
     unknown = sorted(set(data) - set(_FIELDS))
     if unknown:
         raise ValueError("unknown setting: " + ", ".join(unknown))
