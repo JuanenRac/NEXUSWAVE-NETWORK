@@ -53,16 +53,19 @@ def parse_hello(datagram: bytes) -> str:
     return source
 
 
-def _require_loopback(host: str) -> None:
-    if not ipaddress.IPv4Address(host).is_loopback:
+def _loopback(host: str) -> str:
+    """The loopback address that was checked, to use instead of what was given; ValueError for any other."""
+    address = ipaddress.IPv4Address(host)
+    if not address.is_loopback:
         raise ValueError("the simulated discovery only uses loopback addresses")
+    return str(address)
 
 
 class Listener:
     """Receives announcements on the loopback and records them in a LinkMonitor."""
 
     def __init__(self, monitor: LinkMonitor, host: str = "127.0.0.1", port: int = 0) -> None:
-        _require_loopback(host)
+        host = _loopback(host)
         self.monitor = monitor
         self.refused = 0
         self._socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
@@ -96,7 +99,7 @@ class Listener:
 
 def announce(node_id: str, address: tuple[str, int], timestamp_ms: int) -> None:
     """Sends one announcement to a listener on the loopback."""
-    _require_loopback(address[0])
+    address = (_loopback(address[0]), address[1])
     with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sender:
         sender.sendto(build_hello(node_id, timestamp_ms), address)
 

@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- The simulated discovery binds and sends to the loopback address it has checked, not to the text it was given; more addresses refused in the tests (code scanning alert).
 - Discovery simulated on the loopback (`discovery.py`): announcements as `state.heartbeat` messages over UDP, strict reading of what arrives, and a listener that records them in the link model. It refuses any address that is not loopback and sends nothing unless called; it is not authenticated. Host tests only.
 - The default port of NEXUSWAVE-SERVER is now 18190 (it was 18090, which another program of the same machine uses); the defaults and examples here follow.
 - Screenshots in the eight READMEs, taken from the running software (`docs/screenshots/`); the captions say where the data comes from. The `Screenshots` workflow of NEXUSWAVE-DOCS takes them again.
