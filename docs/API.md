@@ -21,6 +21,7 @@ The sender side of the audio that goes to NEXUSWAVE-NODE-IP-MPX. It builds datag
 * `LinkConfig`, `load_config(path)`: see [CONFIGURATION.md](CONFIGURATION.md).
 * `LinkMonitor(config).on_hello(node_id, now, rtt_ms=None)` returns `True` for a new node.
 * `state(node_id, now)` is `unknown`, `up`, `degraded` or `lost`; `missed(node_id, now)` counts the missed announcements.
+* `chain_state(node_ids, now)` is the worst state among the nodes of one leg of a chain (`lost`, `unknown`, `degraded`, `up`). Its values are those of the `link` of a leg observation of `nexuswave_core.redundancy`.
 * `expire(now)` forgets silent nodes and returns their identifiers; `snapshot(now)` returns the state of every node.
 
 ## `nexuswave_network.discovery`

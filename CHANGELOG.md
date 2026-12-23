@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- `LinkMonitor.chain_state`: the link state of one leg of a main and backup chain, the worst among its nodes. Tests with injected faults (lost link, partition, lost and late announcements) over a simulated channel; the switching itself is tested with NEXUSWAVE-CORE when it is next to the repository.
 - Model of the sender of the audio that goes to a node (`media.py`): one or two paths with the same stream, and parity packets over rows and columns in the format of NEXUSWAVE-NODE-IP-MPX. Its configuration refuses unknown or inconsistent settings and addresses that are not loopback, private or link-local. It opens and sends nothing. Host tests only.
 - Fixed: the endpoint policy took broadcast (`255.255.255.255`) and reserved IPv4 addresses as private, so an unencrypted protocol was accepted on them.
 - Fixed: the link configuration accepted `NaN` (no link was ever declared lost), infinity, booleans, text and fractional counts, and a file holding something other than a JSON object; all are refused with a `ValueError`.
