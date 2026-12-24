@@ -228,6 +228,7 @@ class TransportTest(unittest.TestCase):
     def test_a_caller_without_certificate_is_refused(self):
         server, port = self.serve()
         context = ssl.create_default_context(cafile=self.authority)
+        context.minimum_version = ssl.TLSVersion.TLSv1_2
         answer = b""
         try:
             with socket.create_connection(("127.0.0.1", port), timeout=WAIT_S) as connection:
