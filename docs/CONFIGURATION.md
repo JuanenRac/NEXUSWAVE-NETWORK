@@ -25,6 +25,24 @@
 | `columns` | 0 | step of the column parity, 2 to 255; 0: none |
 | `column_depth` | 0 | packets per column, 2 to 255; `columns` times (`column_depth` - 1) is at most 511 |
 
+## Encrypted transport
+
+`nexuswave_network.transport.load_transport_config(path)` reads a JSON object; `transport.config.example.json` shows the one of a node, switched off. An unknown name is refused. A relative file path starts at the folder of the configuration file.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `enabled` | false | nothing listens and nothing connects unless it is `true` |
+| `node_id` | "" | identifier of this side, the same as the DNS name of its certificate |
+| `host` | "127.0.0.1" | server: the loopback, private or link-local IPv4 address it listens on. Node: the address it connects to |
+| `port` | 18192 | TCP port; 0 lets the system choose one for the server |
+| `server_name` | "" | node: name the certificate of the server must have; empty: `host` |
+| `ca_file` | "" | certificate of the authority of the installation; no other is trusted |
+| `cert_file` | "" | certificate of this side |
+| `key_file` | "" | private key of this side, without password |
+| `allowed_peers` | [] | server: identifiers that are accepted; empty: any certificate of the authority |
+| `timeout_s` | 10.0 | seconds allowed for the connection and for each message |
+| `max_connections` | 16 | server: connections served at the same time |
+
 ## Other files
 
 `config.example.json` shows the addresses a deployment would give to the policy. No program reads it yet.
