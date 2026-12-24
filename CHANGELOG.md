@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 - Encrypted transport (`transport.py`): announcements between two programs over TCP with TLS 1.2 or later and a certificate on both sides. Off unless the configuration enables it; it trusts only the authority of the installation, refuses expired, foreign, missing and wrongly named certificates, and a node can only announce a name its certificate carries. Commands `serve` and `send`, an example configuration and how to create the certificates (`docs/`). No certificate or key in the repository. Tests between two processes with certificates created by the test; not tried between two machines.
 - The test that calls without a certificate states TLS 1.2 as the lowest version (code scanning alert).
 - CodeQL workflow: newer pinned version of the CodeQL action.
