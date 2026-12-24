@@ -35,13 +35,13 @@ GPL-3.0-or-later - see LICENSE
 
 | | |
 |---|---|
-| Testes | 57 (`unittest`) |
+| Testes | 80 (`unittest`) |
 
 ## Resumo
 
 O NEXUSWAVE é uma plataforma modular de nós, subsistemas e ferramentas para gerar, processar, distribuir, supervisionar e controlar a radiodifusão FM analógica. Trabalha com MPX em banda base; não gera nem amplifica RF.
 
-O agente de rede do ecossistema: como os componentes se encontram e comunicam em segurança. O transporte de áudio entre nós e a sincronização ainda não estão decididos. Hoje tem, experimentado apenas com testes no PC: a regra que aceita ou recusa o endereço de um servidor ou broker, com a sua linha de comandos, e um modelo de descoberta e estado da ligação que não envia nada nem abre qualquer ligação. Dá ainda o estado da ligação de um ramo de uma cadeia principal e de reserva, experimentado com falhas injetadas num canal simulado.
+O agente de rede do ecossistema: como os componentes se encontram e comunicam em segurança. O transporte de áudio entre nós e a sincronização ainda não estão decididos. Hoje tem, experimentado apenas com testes no PC: a regra que aceita ou recusa o endereço de um servidor ou broker, com a sua linha de comandos, e um modelo de descoberta e estado da ligação que não envia nada nem abre qualquer ligação. Dá ainda o estado da ligação de um ramo de uma cadeia principal e de reserva, experimentado com falhas injetadas num canal simulado. Além disso, dois programas podem trocar anúncios por TLS com certificado dos dois lados, desligado enquanto não for configurado; experimentado entre dois processos no mesmo computador.
 
 ## Capturas de ecrã
 

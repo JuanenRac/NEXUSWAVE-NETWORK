@@ -29,6 +29,13 @@ The sender side of the audio that goes to NEXUSWAVE-NODE-IP-MPX. It builds datag
 * `build_hello(node_id, timestamp_ms)` and `parse_hello(datagram)`: the announcement described in [MESSAGES.md](MESSAGES.md).
 * `Listener(monitor, host, port)` and `announce(node_id, address, timestamp_ms)`: loopback addresses only.
 
+## `nexuswave_network.transport`
+
+* `TransportConfig`, `load_transport_config(path)`: see [CONFIGURATION.md](CONFIGURATION.md).
+* `TransportServer(config, monitor=None, report=None)`: `serve_forever()`, `close()`, `address`, `accepted`, `refused`.
+* `TransportClient(config)`: in a `with` block; `heartbeat()` returns the round trip in milliseconds or raises `TransportError`.
+* `server_context(config)` and `client_context(config)` return the `ssl.SSLContext` of each side.
+
 ## Command line
 
 See [USAGE.md](USAGE.md). Exit code 0 when the address or every identifier is accepted, 1 when refused, 2 for wrong arguments.

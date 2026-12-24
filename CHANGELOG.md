@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Encrypted transport (`transport.py`): announcements between two programs over TCP with TLS 1.2 or later and a certificate on both sides. Off unless the configuration enables it; it trusts only the authority of the installation, refuses expired, foreign, missing and wrongly named certificates, and a node can only announce a name its certificate carries. Commands `serve` and `send`, an example configuration and how to create the certificates (`docs/`). No certificate or key in the repository. Tests between two processes with certificates created by the test; not tried between two machines.
 - CodeQL workflow: newer pinned version of the CodeQL action.
 - The project manifest and the texts of the README files (eight languages) describe what the repository does today in place of calling it a skeleton.
 - README (eight languages): the quick facts give the number of automated tests. The list of repositories includes NEXUSWAVE-IOS.

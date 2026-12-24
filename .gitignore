@@ -16,3 +16,6 @@ sdkconfig.old
 managed_components/
 secrets/*
 !secrets/README.md
+certs/
+*.key
+*.pem
