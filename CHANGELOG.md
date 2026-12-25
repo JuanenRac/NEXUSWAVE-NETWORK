@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- An IPv4 address written as IPv6 (`::ffff:...`) is judged as the IPv4 address, so a public one is never accepted without encryption, whatever the Python release.
+- Transport: an answer nested too deeply ends as a refused connection instead of an unexpected error.
+- More tests: cut and oversized frames, a listener that closes or answers something else, the connection limit, unusable key files and the command line.
 - CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 - Encrypted transport (`transport.py`): announcements between two programs over TCP with TLS 1.2 or later and a certificate on both sides. Off unless the configuration enables it; it trusts only the authority of the installation, refuses expired, foreign, missing and wrongly named certificates, and a node can only announce a name its certificate carries. Commands `serve` and `send`, an example configuration and how to create the certificates (`docs/`). No certificate or key in the repository. Tests between two processes with certificates created by the test; not tried between two machines.
 - The test that calls without a certificate states TLS 1.2 as the lowest version (code scanning alert).
