@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nexuswave-network"
-version = "0.0.1"
+version = "0.0.2"
 description = "Transport, discovery and secure communication of NEXUSWAVE"
 requires-python = ">=3.11"
 license = "GPL-3.0-or-later"

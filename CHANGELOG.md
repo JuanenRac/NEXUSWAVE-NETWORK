@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.0.2] - Encrypted transport and stricter address checks
+
 - An IPv4 address written as IPv6 (`::ffff:...`) is judged as the IPv4 address, so a public one is never accepted without encryption, whatever the Python release.
 - Transport: an answer nested too deeply ends as a refused connection instead of an unexpected error.
 - More tests: cut and oversized frames, a listener that closes or answers something else, the connection limit, unusable key files and the command line.
