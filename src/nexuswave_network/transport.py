@@ -283,7 +283,7 @@ class TransportClient:
             if data is None:
                 raise TransportError("the listener closed the connection without confirming")
             reply = json.loads(data)
-        except (OSError, ValueError) as error:
+        except (OSError, ValueError, RecursionError) as error:
             raise TransportError(f"connection refused: {error}") from None
         if not isinstance(reply, dict) or reply.get("correlation_id") != json.loads(message)["msg_id"]:
             raise TransportError("the answer does not belong to the announcement")

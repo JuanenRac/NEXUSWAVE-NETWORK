@@ -32,6 +32,9 @@ def _is_local(host: str) -> bool:
         address = ipaddress.ip_address(host)
     except ValueError:
         return False
+    # An IPv4 address written as IPv6 is judged by the IPv4 one: older Python releases count every one of them as private.
+    if address.version == 6 and address.ipv4_mapped is not None:
+        address = address.ipv4_mapped
     # 0.0.0.0, ::, broadcast, multicast and the reserved ranges are not one machine of this network, although the address
     # library counts some of them as private.
     if address.is_unspecified or address.is_multicast or (address.version == 4 and address.is_reserved):
