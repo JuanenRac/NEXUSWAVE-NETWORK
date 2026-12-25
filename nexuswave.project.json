@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "ecosystem": "NEXUSWAVE",
   "name": "NEXUSWAVE-NETWORK",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "role": "Transport, discovery and secure communication",
   "stack": "Python 3",
   "technologies": [
@@ -16,7 +16,7 @@
   "hardware_bound": false,
   "family": "Core Services",
   "parent": null,
-  "native_version": "0.0.1",
+  "native_version": "0.0.2",
   "build": "python -m unittest discover -s tests",
   "notes": "Rule that accepts or refuses a server or broker address, a model of discovery and link state that opens no connection and the link state of a leg of the main and backup chain. Tried only with host tests; the audio transport is not decided. Nothing has been tried on real hardware."
 }
