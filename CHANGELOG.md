@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Shared project tool: `ctest` runs with `--no-tests=error`, so a test build that registers no test fails instead of passing.
+- The changelog is no longer merged with `merge=union`, which left entries repeated or in the wrong section.
+
 ## [0.0.2] - Encrypted transport and stricter address checks
 
 - An IPv4 address written as IPv6 (`::ffff:...`) is judged as the IPv4 address, so a public one is never accepted without encryption, whatever the Python release.
